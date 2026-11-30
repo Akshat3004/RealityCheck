@@ -71,15 +71,18 @@ realitycheck/
   constraints.py     # structured extraction validation
   verifier.py        # explicit weighting, applicability, conflict aggregation
   evaluate.py        # metrics and annotator agreement
+  dataset.py         # pilot bundle/label validation, kappa, adjudication, gold JSONL
 
 data/
   synthetic_smoke_cases.jsonl   # invented fixtures ONLY
-  annotation_template.csv       # starting annotation columns
+  annotation_template.csv       # labelling-sheet columns (generate real sheets with `dataset sheet`)
+  pilot/                        # 20-case pilot: claims.csv, passages.csv, dataset card
   README.md
 
 docs/
   TECHNICAL_DESIGN.md
   ANNOTATION_GUIDELINES.md
+  PILOT_WORKFLOW.md             # bundles -> independent labels -> kappa -> adjudication -> gold
   MILESTONE3_RESULTS_TEMPLATE.md
 
 tests/               # unit tests, no external API calls
@@ -102,6 +105,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for proposed task ownership and pull-req
 
 **Reference design:** [docs/TECHNICAL_DESIGN.md](docs/TECHNICAL_DESIGN.md).  
 **Labeling protocol:** [docs/ANNOTATION_GUIDELINES.md](docs/ANNOTATION_GUIDELINES.md).  
+**Pilot dataset workflow:** [docs/PILOT_WORKFLOW.md](docs/PILOT_WORKFLOW.md).  
 **Progress report template:** [docs/MILESTONE3_RESULTS_TEMPLATE.md](docs/MILESTONE3_RESULTS_TEMPLATE.md).
 
 ## GitHub creation and collaborator setup

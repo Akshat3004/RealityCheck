@@ -34,6 +34,10 @@ Record the `decisive_evidence_ids` needed for the verdict. Mark exact mismatches
 6. Temporal mismatch may matter if product versions or knowledge changed; preserve claim date and source date.
 7. A general news story mentioning batteries but giving no measurement is a distractor.
 
+## Recording labels
+
+Use the sheets produced by `python -m realitycheck.dataset sheet` (see [PILOT_WORKFLOW.md](PILOT_WORKFLOW.md)). `mismatch_type` is one or more of `entity`, `version`, `metric`, `comparison_baseline`, `condition`, `quantifier`, `quantity`, `time_period`, `other`, separated by `;`. It is required for `RELATED_NOT_APPLICABLE` and must be empty for `SUPPORTS`/`REFUTES`. Mark `is_decisive=true` on the passages listed as decisive evidence; only applicable passages qualify.
+
 ## Independent review and agreement
 
 Start with 20 pilot claims. Two members each independently annotate claim labels **and** pair relations, while the third adjudicates. Compute Cohen's kappa before adjudication. Disagreement review should focus on cases where the two reviewers differ because of scope, quantifier, or source reliability. Freeze revised guidelines before labeling held-out cases.
